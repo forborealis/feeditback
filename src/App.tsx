@@ -252,11 +252,8 @@ export default function App() {
         {/* Intro Greeting Banner Card */}
         <div className="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-8 text-left" id="promo-banner">
           <div className="max-w-2xl space-y-3">
-            <span className="text-[10px] uppercase font-bold text-stone-500 dark:text-stone-400 bg-stone-100 dark:bg-stone-800 border border-stone-200 dark:border-stone-750 px-2.5 py-0.5 rounded-md tracking-wider inline-block">
-              Engineering Feedback System
-            </span>
             <h1 className="text-2xl md:text-3.5xl font-semibold text-stone-950 dark:text-stone-50 tracking-tight leading-tight">
-              Optimize Core Training. <span className="text-stone-450 dark:text-stone-400 font-normal">Shape the Tech Stack.</span>
+             Optimize Training Feedback. <span className="text-stone-450 dark:text-stone-400 font-normal">Make It Measurable.</span>
             </h1>
             <p className="text-xs md:text-sm text-stone-500 dark:text-stone-400 leading-relaxed font-normal">
               Register for upcoming peer development events, check scheduled tracks, upload live workshop slides, and contribute insights. The integrated sentiment parsing engine aggregates feedback metrics to optimize organizational learning quality.
