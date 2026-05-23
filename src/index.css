@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-roboto: "Poppins", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  
+  /* Brand colors matching the palette: White, Black, Dark Blue, Light Blue */
+  --color-brand-dark-blue: #0A2540;
+  --color-brand-light-blue: #00D4B2; /* or high vibrant blue/sky */
+  --color-brand-vibrant-blue: #0077F5;
+}
+
+/* Custom dark mode base override if necessary */
+.dark body {
+  background-color: #030712;
+  color: #f3f4f6;
+}
+

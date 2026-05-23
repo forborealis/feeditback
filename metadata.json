@@ -1,0 +1,6 @@
+{
+  "name": "FeedITBack",
+  "description": "An organization-wide event participation and feedback platform designed for tracking tech events, displaying sentiment analysis data, sharing and downloading event photos, and providing AI-powered suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
